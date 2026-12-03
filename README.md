@@ -4,7 +4,20 @@ Album Searcher for Google Photos gives you an enhanced search experience for alb
 
 Please note that Album Searcher for Google Photos is unofficial and not endorsed by Google.
 
+## End-of-Life
+
+Please note that Album Searcher for Google Photos is end-of-life as of Monday 31 March 2025.
+
+Unfortunately this decision has been forced upon us due to changes to the Google Photos APIs.
+
+More information regarding these changes to the Google Photos APIs can be found in [this](https://developers.googleblog.com/google-photos-picker-api-launch-and-library-api-updates) article.
+
+This repository has been archived and is no longer maintained.
+
 ## Getting Started
+
+> [!WARNING]
+> These instructions no longer work, because the "[https://www.googleapis.com/auth/photoslibrary.readonly](https://developers.google.com/identity/protocols/oauth2/scopes#photoslibrary)" scope has been removed from the Photos Library API. They are kept for reference only.
 
 1. Create a [Google Cloud Platform project](https://console.cloud.google.com/projectcreate).
 2. Enable the [Photos Library API](https://console.cloud.google.com/apis/library/photoslibrary.googleapis.com).
